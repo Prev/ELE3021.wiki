@@ -1,0 +1,16 @@
+## Project 01. Simple Unix Shell
+
+Shell program that operates below.
+
+1. User types command to the prompt.
+2. Shell creates a child process.
+3. Child process execute the command.
+
+[See More](./project1-shell)
+
+
+## Project 02. MLFQ and Stride scheduling
+
+Design a new scheduler with MLFQ and Stride.
+
+[See More](./project-2-scheduling)
