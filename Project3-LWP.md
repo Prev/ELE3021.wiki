@@ -92,8 +92,8 @@ Separated to [different page](/project3-implementations)
 ## Result
 Currently passed all test in `threadtest.c`
 
-![result1](/uploads/9d789d8196908c762bebe92f185e24c5/result1.png)
+![result1](https://hconnect.hanyang.ac.kr/2018_ELE3021_12783/2018_ELE3021_2015004857/uploads/9d789d8196908c762bebe92f185e24c5/result1.png)
 
-![result2](/uploads/b9c04a0e4b9f58964b2e3b481a4c2abf/result2.png)
+![result2](https://hconnect.hanyang.ac.kr/2018_ELE3021_12783/2018_ELE3021_2015004857/uploads/b9c04a0e4b9f58964b2e3b481a4c2abf/result2.png)
 
-![result3](/uploads/2fd650c41ab6d98ecefac569e031c4c1/result3.png)
+![result3](https://hconnect.hanyang.ac.kr/2018_ELE3021_12783/2018_ELE3021_2015004857/uploads/2fd650c41ab6d98ecefac569e031c4c1/result3.png)
