@@ -85,7 +85,7 @@ In addition to this, the thread `id` and a variable that can store the return va
 
 ## Implementation
 
-Separated to [different page](/project3-implementations)
+Separated to [different page](./Project3-LWP-implementations)
 
 <br>
 
