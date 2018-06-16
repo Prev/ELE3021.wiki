@@ -93,7 +93,7 @@ struct {
 
 ## Implementation
 
-Separated to [different page](/project2-scheduling-implementations)
+Separated to [different page](./project2-scheduling-implementations)
 
 ## Result
 
