@@ -13,7 +13,7 @@ Shell program that operates below.
 
 Design a new scheduler with MLFQ and Stride.
 
-[See More](./project-2-scheduling)
+[See More](./project2-scheduling)
 
 
 
