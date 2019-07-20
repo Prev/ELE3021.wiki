@@ -1,9 +1,3 @@
----
-
-**\*\*\* 여러분 잘 보셨으면 Star좀 눌러주세요 \*\*\***
-
----
-
 ## Project 01. Simple Unix Shell
 
 Shell program that operates below.
